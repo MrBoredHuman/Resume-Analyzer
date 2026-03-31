@@ -77,6 +77,4 @@ Deployed using Streamlit Community Cloud.
 
 ---
 
-## 👨‍💻 Author
 
-Anusha
