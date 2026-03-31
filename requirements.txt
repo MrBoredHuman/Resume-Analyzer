@@ -4,3 +4,4 @@ pandas
 matplotlib
 sentence-transformers
 pdfplumber
+torch
